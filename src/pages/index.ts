@@ -1,0 +1,9 @@
+export { LandingPage } from './LandingPage';
+export { LoginPage } from './LoginPage';
+export { RegisterPage } from './RegisterPage';
+export { DashboardPage } from './DashboardPage';
+export { CoursesPage } from './CoursesPage';
+export { GamesPage } from './GamesPage';
+export { LeaderboardPage } from './LeaderboardPage';
+export { ProfilePage } from './ProfilePage';
+export { SettingsPage } from './SettingsPage';
